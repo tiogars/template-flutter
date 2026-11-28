@@ -1,8 +1,15 @@
-# Task Manager
+# Task Manager Template
 
 A Flutter application for authenticated Task management, Tag categorization and
 hierarchical Nomenclatures. Administrators can create, edit and delete records;
 other authenticated users have read-only access.
+
+This project serves as a template for building Flutter applications that interact with an authenticated REST API for task management.
+
+[Github repository](https://github.com/tiogars/template-flutter-api-client)
+[Issues](https://github.com/tiogars/template-flutter-api-client/issues)
+[Actions](https://github.com/tiogars/template-flutter-api-client/actions)
+[Pages](https://tiogars.github.io/template-flutter-api-client)
 
 Tasks include status, priority, an optional due date (`YYYY-MM-DD`), assignee,
 multiple tags and an optional nomenclature. Nomenclature selectors show ancestry
