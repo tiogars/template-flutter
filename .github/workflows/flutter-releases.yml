@@ -59,7 +59,7 @@ jobs:
         run: |
           flutter config --no-analytics --enable-linux-desktop
           bash scripts/package-release.sh android linux
-      - uses: actions/upload-artifact@v4.6.2
+      - uses: actions/upload-artifact@v7.0.2
         with:
           name: flutter-android-linux
           path: flutter-artifacts/
@@ -90,7 +90,7 @@ jobs:
           flutter config --enable-windows-desktop --no-analytics
           if ($LASTEXITCODE -ne 0) { throw 'Flutter configuration failed.' }
           & ./template-flutter/scripts/package-windows.ps1 -ApiBaseUrl $env:API_BASE_URL -OutputDir (Join-Path $env:GITHUB_WORKSPACE 'flutter-artifacts')
-      - uses: actions/upload-artifact@v4.6.2
+      - uses: actions/upload-artifact@v7.0.2
         with:
           name: flutter-windows
           path: flutter-artifacts/
