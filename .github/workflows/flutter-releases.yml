@@ -28,12 +28,12 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 90
     steps:
-      - uses: actions/checkout@v4.2.2
+      - uses: actions/checkout@v7.0.1
         with:
           path: template-flutter
           persist-credentials: false
       # pubspec.yaml references the client through ../template-flutter-api-client
-      - uses: actions/checkout@v4.2.2
+      - uses: actions/checkout@v7.0.1
         with:
           repository: tiogars/template-flutter-api-client
           path: template-flutter-api-client
@@ -70,11 +70,11 @@ jobs:
     runs-on: windows-2022
     timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v4.2.2
+      - uses: actions/checkout@v7.0.1
         with:
           path: template-flutter
           persist-credentials: false
-      - uses: actions/checkout@v4.2.2
+      - uses: actions/checkout@v7.0.1
         with:
           repository: tiogars/template-flutter-api-client
           path: template-flutter-api-client
