@@ -38,7 +38,7 @@ jobs:
           repository: tiogars/template-flutter-api-client
           path: template-flutter-api-client
           persist-credentials: false
-      - uses: actions/setup-java@v5
+      - uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: '21'
